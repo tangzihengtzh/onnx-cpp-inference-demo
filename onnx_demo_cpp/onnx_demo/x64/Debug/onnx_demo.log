@@ -1,0 +1,4 @@
+﻿cl : 命令行  warning D9025: 正在重写“/sdl”(用“/GS-”)
+  main.cpp
+E:\visualstudio project\onnx_demo\onnx_demo\main.cpp(40,15): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  onnx_demo.vcxproj -> E:\visualstudio project\onnx_demo\x64\Debug\onnx_demo.exe
